@@ -1,0 +1,32 @@
+test_braking (test_control.ControlTest.test_braking) ... ok
+test_calibration_inverse (test_control.ControlTest.test_calibration_inverse) ... ok
+test_center (test_control.ControlTest.test_center) ... ok
+test_deadbands (test_control.ControlTest.test_deadbands) ... ok
+test_duplicate_timestamp_rejected (test_control.ControlTest.test_duplicate_timestamp_rejected) ... ok
+test_fallback_rejected_by_final_velocity_estimator (test_control.ControlTest.test_fallback_rejected_by_final_velocity_estimator) ... ok
+test_gap_rejected (test_control.ControlTest.test_gap_rejected) ... ok
+test_legacy_p (test_control.ControlTest.test_legacy_p) ... ok
+test_moving_away (test_control.ControlTest.test_moving_away) ... ok
+test_nonfinite_velocity (test_control.ControlTest.test_nonfinite_velocity) ... ok
+test_position_correction (test_control.ControlTest.test_position_correction) ... ok
+test_saturation (test_control.ControlTest.test_saturation) ... ok
+test_tracking_loss (test_control.ControlTest.test_tracking_loss) ... ok
+test_velocity_estimation (test_control.ControlTest.test_velocity_estimation) ... ok
+test_file_integrity (test_evidence.EvidenceTest.test_file_integrity) ... ok
+test_partial_correction_with_overshoot (test_evidence.EvidenceTest.test_partial_correction_with_overshoot) ... ok
+test_rc_bounds (test_evidence.EvidenceTest.test_rc_bounds) ... ok
+test_run_classification (test_evidence.EvidenceTest.test_run_classification) ... ok
+test_unresolved_final_run (test_evidence.EvidenceTest.test_unresolved_final_run) ... ok
+test_centered_forward_line (test_navigation.HistoricalNavigationTest.test_centered_forward_line) ... ok
+test_correction (test_navigation.HistoricalNavigationTest.test_correction) ... ok
+test_path_loss_stops_guidance (test_navigation.HistoricalNavigationTest.test_path_loss_stops_guidance) ... ok
+test_supported_route (test_navigation.HistoricalNavigationTest.test_supported_route) ... ok
+test_unsupported_route (test_navigation.HistoricalNavigationTest.test_unsupported_route) ... ok
+test_wrong_axis (test_navigation.HistoricalNavigationTest.test_wrong_axis) ... ok
+test_recorded_path_shape (test_vision_optional.VisionTest.test_recorded_path_shape) ... skipped 'Optional OpenCV dependency not installed'
+test_template_shape_and_self_match (test_vision_optional.VisionTest.test_template_shape_and_self_match) ... skipped 'Optional OpenCV dependency not installed'
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.088s
+
+OK (skipped=2)

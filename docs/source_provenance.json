@@ -1,0 +1,471 @@
+[
+  {
+    "module": "tello_portfolio/control.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "HOME_REF"
+    ],
+    "source_lines": [
+      128,
+      128
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/control.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "HOME_MATRIX"
+    ],
+    "source_lines": [
+      129,
+      129
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/control.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "PD_HOME_REF"
+    ],
+    "source_lines": [
+      131,
+      131
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/control.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "PD_HOME_MATRIX"
+    ],
+    "source_lines": [
+      132,
+      132
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/control.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "HOME_GAIN"
+    ],
+    "source_lines": [
+      133,
+      133
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/control.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "HOME_DEADBAND"
+    ],
+    "source_lines": [
+      134,
+      134
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/control.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "HOME_MAX_RC"
+    ],
+    "source_lines": [
+      135,
+      135
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/control.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "visual_home_rc"
+    ],
+    "source_lines": [
+      161,
+      169
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/control.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "HOME_PD_KP"
+    ],
+    "source_lines": [
+      172,
+      172
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/control.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "HOME_PD_KD"
+    ],
+    "source_lines": [
+      173,
+      173
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/control.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "visual_home_velocity"
+    ],
+    "source_lines": [
+      176,
+      188
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/control.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "visual_home_pd_rc"
+    ],
+    "source_lines": [
+      229,
+      237
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/vision.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "PAD1_MIN_SCORE"
+    ],
+    "source_lines": [
+      28,
+      28
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/vision.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "visual_pad1"
+    ],
+    "source_lines": [
+      30,
+      47
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/vision.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "HOME_OFFSET"
+    ],
+    "source_lines": [
+      127,
+      127
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/vision.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "visual_home_position"
+    ],
+    "source_lines": [
+      137,
+      149
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/vision.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "HOME_M24_OFFSET"
+    ],
+    "source_lines": [
+      191,
+      191
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/vision.py",
+    "source_file": "tello_pad1_to_pad3.py",
+    "names": [
+      "combined_pd_tracker"
+    ],
+    "source_lines": [
+      193,
+      227
+    ],
+    "source_sha256": "799e4a0cd1ffc945cb2b02becca76cd06e875660c98ee32becfdf46f857f616b"
+  },
+  {
+    "module": "tello_portfolio/geometry.py",
+    "source_file": "offline_path_geometry.py",
+    "names": [
+      "EXPECTED_SHAPE"
+    ],
+    "source_lines": [
+      21,
+      21
+    ],
+    "source_sha256": "3fa492e7b8caccc75fca15fd869f16c47a992f755c87e131b45a4507aa114aba"
+  },
+  {
+    "module": "tello_portfolio/geometry.py",
+    "source_file": "offline_path_geometry.py",
+    "names": [
+      "MAX_CENTRE_DISTANCE"
+    ],
+    "source_lines": [
+      22,
+      22
+    ],
+    "source_sha256": "3fa492e7b8caccc75fca15fd869f16c47a992f755c87e131b45a4507aa114aba"
+  },
+  {
+    "module": "tello_portfolio/geometry.py",
+    "source_file": "offline_path_geometry.py",
+    "names": [
+      "LOCAL_RADIUS"
+    ],
+    "source_lines": [
+      23,
+      23
+    ],
+    "source_sha256": "3fa492e7b8caccc75fca15fd869f16c47a992f755c87e131b45a4507aa114aba"
+  },
+  {
+    "module": "tello_portfolio/geometry.py",
+    "source_file": "offline_path_geometry.py",
+    "names": [
+      "MIN_LOCAL_PIXELS"
+    ],
+    "source_lines": [
+      24,
+      24
+    ],
+    "source_sha256": "3fa492e7b8caccc75fca15fd869f16c47a992f755c87e131b45a4507aa114aba"
+  },
+  {
+    "module": "tello_portfolio/geometry.py",
+    "source_file": "offline_path_geometry.py",
+    "names": [
+      "MIN_LINEARITY"
+    ],
+    "source_lines": [
+      25,
+      25
+    ],
+    "source_sha256": "3fa492e7b8caccc75fca15fd869f16c47a992f755c87e131b45a4507aa114aba"
+  },
+  {
+    "module": "tello_portfolio/geometry.py",
+    "source_file": "offline_path_geometry.py",
+    "names": [
+      "skeletonize"
+    ],
+    "source_lines": [
+      28,
+      38
+    ],
+    "source_sha256": "3fa492e7b8caccc75fca15fd869f16c47a992f755c87e131b45a4507aa114aba"
+  },
+  {
+    "module": "tello_portfolio/geometry.py",
+    "source_file": "offline_path_geometry.py",
+    "names": [
+      "analyze"
+    ],
+    "source_lines": [
+      41,
+      118
+    ],
+    "source_sha256": "3fa492e7b8caccc75fca15fd869f16c47a992f755c87e131b45a4507aa114aba"
+  },
+  {
+    "module": "tello_portfolio/geometry.py",
+    "source_file": "offline_path_geometry.py",
+    "names": [
+      "analyze_direction"
+    ],
+    "source_lines": [
+      121,
+      230
+    ],
+    "source_sha256": "3fa492e7b8caccc75fca15fd869f16c47a992f755c87e131b45a4507aa114aba"
+  },
+  {
+    "module": "tello_portfolio/navigation.py",
+    "source_file": "tello_marker_mvp.py",
+    "names": [
+      "HOME"
+    ],
+    "source_lines": [
+      17,
+      17
+    ],
+    "source_sha256": "861d1c977c845f40c0a23315f3da82f04e124a82d0788e3d864787ace4cb2411"
+  },
+  {
+    "module": "tello_portfolio/navigation.py",
+    "source_file": "tello_marker_mvp.py",
+    "names": [
+      "CENTER_X",
+      "CENTER_Y"
+    ],
+    "source_lines": [
+      18,
+      18
+    ],
+    "source_sha256": "861d1c977c845f40c0a23315f3da82f04e124a82d0788e3d864787ace4cb2411"
+  },
+  {
+    "module": "tello_portfolio/navigation.py",
+    "source_file": "tello_marker_mvp.py",
+    "names": [
+      "DEADBAND_PX"
+    ],
+    "source_lines": [
+      21,
+      21
+    ],
+    "source_sha256": "861d1c977c845f40c0a23315f3da82f04e124a82d0788e3d864787ace4cb2411"
+  },
+  {
+    "module": "tello_portfolio/navigation.py",
+    "source_file": "tello_marker_mvp.py",
+    "names": [
+      "RC_PERIOD"
+    ],
+    "source_lines": [
+      22,
+      22
+    ],
+    "source_sha256": "861d1c977c845f40c0a23315f3da82f04e124a82d0788e3d864787ace4cb2411"
+  },
+  {
+    "module": "tello_portfolio/navigation.py",
+    "source_file": "tello_marker_mvp.py",
+    "names": [
+      "LINE_ANGLE_TOLERANCE"
+    ],
+    "source_lines": [
+      31,
+      31
+    ],
+    "source_sha256": "861d1c977c845f40c0a23315f3da82f04e124a82d0788e3d864787ace4cb2411"
+  },
+  {
+    "module": "tello_portfolio/navigation.py",
+    "source_file": "tello_marker_mvp.py",
+    "names": [
+      "MIN_TAPE_WIDTH_PX"
+    ],
+    "source_lines": [
+      32,
+      32
+    ],
+    "source_sha256": "861d1c977c845f40c0a23315f3da82f04e124a82d0788e3d864787ace4cb2411"
+  },
+  {
+    "module": "tello_portfolio/navigation.py",
+    "source_file": "tello_marker_mvp.py",
+    "names": [
+      "route_plan"
+    ],
+    "source_lines": [
+      54,
+      60
+    ],
+    "source_sha256": "861d1c977c845f40c0a23315f3da82f04e124a82d0788e3d864787ace4cb2411"
+  },
+  {
+    "module": "tello_portfolio/navigation.py",
+    "source_file": "tello_marker_mvp.py",
+    "names": [
+      "correction_rc"
+    ],
+    "source_lines": [
+      77,
+      83
+    ],
+    "source_sha256": "861d1c977c845f40c0a23315f3da82f04e124a82d0788e3d864787ace4cb2411"
+  },
+  {
+    "module": "tello_portfolio/navigation.py",
+    "source_file": "tello_marker_mvp.py",
+    "names": [
+      "marker_errors"
+    ],
+    "source_lines": [
+      92,
+      98
+    ],
+    "source_sha256": "861d1c977c845f40c0a23315f3da82f04e124a82d0788e3d864787ace4cb2411"
+  },
+  {
+    "module": "tello_portfolio/navigation.py",
+    "source_file": "tello_marker_mvp.py",
+    "names": [
+      "line_error"
+    ],
+    "source_lines": [
+      101,
+      118
+    ],
+    "source_sha256": "861d1c977c845f40c0a23315f3da82f04e124a82d0788e3d864787ace4cb2411"
+  },
+  {
+    "module": "tello_portfolio/navigation.py",
+    "source_file": "tello_marker_mvp.py",
+    "names": [
+      "travel_rc"
+    ],
+    "source_lines": [
+      121,
+      135
+    ],
+    "source_sha256": "861d1c977c845f40c0a23315f3da82f04e124a82d0788e3d864787ace4cb2411"
+  },
+  {
+    "module": "tello_portfolio/navigation.py",
+    "source_file": "tello_marker_mvp.py",
+    "names": [
+      "choose_guidance"
+    ],
+    "source_lines": [
+      138,
+      144
+    ],
+    "source_sha256": "861d1c977c845f40c0a23315f3da82f04e124a82d0788e3d864787ace4cb2411"
+  },
+  {
+    "module": "tello_portfolio/orientation.py",
+    "source_file": "motor_response_v11_m23_right_error_probe.py",
+    "names": [
+      "orient"
+    ],
+    "source_lines": [
+      158,
+      163
+    ],
+    "source_sha256": "12a2c1bf73f7612489adb87b1b672eb9f8d0888535c398bd61e8dfe36f4df8d8"
+  }
+]

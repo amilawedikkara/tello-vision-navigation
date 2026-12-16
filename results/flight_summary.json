@@ -1,0 +1,162 @@
+[
+  {
+    "run": "20261209_102443",
+    "kind": "ground_log",
+    "phases": {
+      "GROUND_LOG": 100
+    },
+    "raw_telemetry_rows": 201,
+    "visual_rows": 97,
+    "recorded_rc_rows": 0,
+    "home_hover_direct_rows": 0,
+    "first_error_px": null,
+    "minimum_error_px": null,
+    "final_error_px": null,
+    "recomputed_ready_rows": 0
+  },
+  {
+    "run": "20261209_103016",
+    "kind": "ground_log",
+    "phases": {
+      "GROUND_LOG": 99
+    },
+    "raw_telemetry_rows": 200,
+    "visual_rows": 98,
+    "recorded_rc_rows": 0,
+    "home_hover_direct_rows": 0,
+    "first_error_px": null,
+    "minimum_error_px": null,
+    "final_error_px": null,
+    "recomputed_ready_rows": 0
+  },
+  {
+    "run": "20261209_103810",
+    "kind": "flight_record",
+    "phases": {
+      "TAKEOFF": 48,
+      "HOME_HOVER": 7,
+      "LANDING": 27
+    },
+    "raw_telemetry_rows": 117,
+    "visual_rows": 8,
+    "recorded_rc_rows": 10,
+    "home_hover_direct_rows": 6,
+    "first_error_px": 73.5,
+    "minimum_error_px": 73.5,
+    "final_error_px": 86.4,
+    "recomputed_ready_rows": 4
+  },
+  {
+    "run": "20261209_105602",
+    "kind": "flight_record",
+    "phases": {
+      "TAKEOFF": 50,
+      "HOME_HOVER": 4,
+      "LANDING": 20
+    },
+    "raw_telemetry_rows": 125,
+    "visual_rows": 53,
+    "recorded_rc_rows": 6,
+    "home_hover_direct_rows": 4,
+    "first_error_px": 67.12,
+    "minimum_error_px": 67.12,
+    "final_error_px": 70.46,
+    "recomputed_ready_rows": 2
+  },
+  {
+    "run": "20261209_134607",
+    "kind": "empty_or_other",
+    "phases": {},
+    "raw_telemetry_rows": 0,
+    "visual_rows": 0,
+    "recorded_rc_rows": 0,
+    "home_hover_direct_rows": 0,
+    "first_error_px": null,
+    "minimum_error_px": null,
+    "final_error_px": null,
+    "recomputed_ready_rows": 0
+  },
+  {
+    "run": "20261209_134706",
+    "kind": "ground_log",
+    "phases": {
+      "GROUND_LOG": 102
+    },
+    "raw_telemetry_rows": 201,
+    "visual_rows": 101,
+    "recorded_rc_rows": 0,
+    "home_hover_direct_rows": 0,
+    "first_error_px": null,
+    "minimum_error_px": null,
+    "final_error_px": null,
+    "recomputed_ready_rows": 0
+  },
+  {
+    "run": "20261209_142702",
+    "kind": "flight_record",
+    "phases": {
+      "TAKEOFF": 32,
+      "HOME_HOVER": 4,
+      "LANDING": 21
+    },
+    "raw_telemetry_rows": 90,
+    "visual_rows": 35,
+    "recorded_rc_rows": 6,
+    "home_hover_direct_rows": 4,
+    "first_error_px": 52.39,
+    "minimum_error_px": 52.39,
+    "final_error_px": 53.45,
+    "recomputed_ready_rows": 2
+  },
+  {
+    "run": "20261209_142738",
+    "kind": "flight_record",
+    "phases": {
+      "TAKEOFF": 25,
+      "HOME_HOVER": 3,
+      "LANDING": 30
+    },
+    "raw_telemetry_rows": 85,
+    "visual_rows": 27,
+    "recorded_rc_rows": 5,
+    "home_hover_direct_rows": 3,
+    "first_error_px": 50.25,
+    "minimum_error_px": 49.37,
+    "final_error_px": 50.36,
+    "recomputed_ready_rows": 1
+  },
+  {
+    "run": "20261209_142820",
+    "kind": "flight_record",
+    "phases": {
+      "TAKEOFF": 24,
+      "HOME_HOVER": 12,
+      "LANDING": 21
+    },
+    "raw_telemetry_rows": 96,
+    "visual_rows": 34,
+    "recorded_rc_rows": 19,
+    "home_hover_direct_rows": 12,
+    "first_error_px": 21.78,
+    "minimum_error_px": 2.24,
+    "final_error_px": 7.21,
+    "recomputed_ready_rows": 10
+  },
+  {
+    "run": "20261209_151748",
+    "kind": "flight_record",
+    "phases": {
+      "TAKEOFF": 59,
+      "HOME_HOVER": 4,
+      "LANDING": 36
+    },
+    "raw_telemetry_rows": 146,
+    "visual_rows": 60,
+    "recorded_rc_rows": 5,
+    "home_hover_direct_rows": 3,
+    "first_error_px": 61.27,
+    "minimum_error_px": 61.27,
+    "final_error_px": 65.76,
+    "recomputed_ready_rows": 1
+  }
+]

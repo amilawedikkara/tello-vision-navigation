@@ -1,0 +1,452 @@
+[
+  {
+    "file": "evidence/logs/mission_pad_flight_20261209_102443.csv",
+    "original_path": "mission_pad_flight_20261209_102443.csv",
+    "sha256": "308c0c3d354e21571f71e53003d46968cd35390e1c14fa4289ca96853ab03e98",
+    "bytes": 7589
+  },
+  {
+    "file": "evidence/logs/mission_pad_flight_20261209_103016.csv",
+    "original_path": "mission_pad_flight_20261209_103016.csv",
+    "sha256": "3383e06c5ea494b3d492ae5bab0b483c844708c39e10dc86cd0277d13980afd6",
+    "bytes": 7022
+  },
+  {
+    "file": "evidence/logs/mission_pad_flight_20261209_103810.csv",
+    "original_path": "mission_pad_flight_20261209_103810.csv",
+    "sha256": "3fce05f9de26657c42991723f400b7e78433593bc4006634660299310bc32281",
+    "bytes": 5488
+  },
+  {
+    "file": "evidence/logs/mission_pad_flight_20261209_105602.csv",
+    "original_path": "mission_pad_flight_20261209_105602.csv",
+    "sha256": "50146a4b3da13b1cd42ef827ac17c3c8106d0937dc2c776fc7709247c44fc882",
+    "bytes": 4872
+  },
+  {
+    "file": "evidence/logs/mission_pad_flight_20261209_134706.csv",
+    "original_path": "mission_pad_flight_20261209_134706.csv",
+    "sha256": "f77d3472a0cd92d7574ce09b7fb733cb9f782e1c438ee96b6f424ff39ce67b27",
+    "bytes": 6682
+  },
+  {
+    "file": "evidence/logs/mission_pad_flight_20261209_142702.csv",
+    "original_path": "mission_pad_flight_20261209_142702.csv",
+    "sha256": "46c240e9ccb36d77905d76db5b4fa39a8cac8899fb2d05c3f87ab1b72048749a",
+    "bytes": 3819
+  },
+  {
+    "file": "evidence/logs/mission_pad_flight_20261209_142738.csv",
+    "original_path": "mission_pad_flight_20261209_142738.csv",
+    "sha256": "031ebfc1251e133ac0086aeae013942437a5424ad31638d1b423f7c78ec67440",
+    "bytes": 3981
+  },
+  {
+    "file": "evidence/logs/mission_pad_flight_20261209_142820.csv",
+    "original_path": "mission_pad_flight_20261209_142820.csv",
+    "sha256": "e68c58fb573f0cc5ac528b6d1a68afce8446866d1cde3bb7922ee4c2c3f61112",
+    "bytes": 3819
+  },
+  {
+    "file": "evidence/logs/mission_pad_flight_20261209_151748.csv",
+    "original_path": "mission_pad_flight_20261209_151748.csv",
+    "sha256": "bbd6b5f35b9b62be1cdfbabf9ca13570b9166f8f1f8118cbe018e08d991c477b",
+    "bytes": 6615
+  },
+  {
+    "file": "evidence/logs/raw_telemetry_mission_pad_flight_20261209_102443.csv",
+    "original_path": "raw_telemetry_mission_pad_flight_20261209_102443.csv",
+    "sha256": "3f93449464eb661298efc345c4874bb91425ecf39665d2c2b148ec6ff6e4bdae",
+    "bytes": 17108
+  },
+  {
+    "file": "evidence/logs/raw_telemetry_mission_pad_flight_20261209_103016.csv",
+    "original_path": "raw_telemetry_mission_pad_flight_20261209_103016.csv",
+    "sha256": "305242151043878c68b9dea395d383627850519def721d16e1e0a1d591b31f14",
+    "bytes": 16013
+  },
+  {
+    "file": "evidence/logs/raw_telemetry_mission_pad_flight_20261209_103810.csv",
+    "original_path": "raw_telemetry_mission_pad_flight_20261209_103810.csv",
+    "sha256": "ac6151f6cd444601910dc4acb3c2446d8fa8559a3743e7d5255b0ae2c716f94f",
+    "bytes": 8960
+  },
+  {
+    "file": "evidence/logs/raw_telemetry_mission_pad_flight_20261209_105602.csv",
+    "original_path": "raw_telemetry_mission_pad_flight_20261209_105602.csv",
+    "sha256": "0276a86a77a4bc9362beeeb0c1a8761e5e03012550935976cb2b11b85fb48855",
+    "bytes": 9356
+  },
+  {
+    "file": "evidence/logs/raw_telemetry_mission_pad_flight_20261209_134607.csv",
+    "original_path": "raw_telemetry_mission_pad_flight_20261209_134607.csv",
+    "sha256": "00d8a90950383963785daba03a1dc5175c9a23d78aa3b6418e58cc0abec6a9fc",
+    "bytes": 81
+  },
+  {
+    "file": "evidence/logs/raw_telemetry_mission_pad_flight_20261209_134706.csv",
+    "original_path": "raw_telemetry_mission_pad_flight_20261209_134706.csv",
+    "sha256": "232aeae50aeec24ef7451caf066309b5f245f58355ec21794983735394f4438f",
+    "bytes": 14983
+  },
+  {
+    "file": "evidence/logs/raw_telemetry_mission_pad_flight_20261209_142702.csv",
+    "original_path": "raw_telemetry_mission_pad_flight_20261209_142702.csv",
+    "sha256": "632ce2ee3dc701994596c2ffabf1daf048d143d6f3649db5590dc0835e9577df",
+    "bytes": 6869
+  },
+  {
+    "file": "evidence/logs/raw_telemetry_mission_pad_flight_20261209_142738.csv",
+    "original_path": "raw_telemetry_mission_pad_flight_20261209_142738.csv",
+    "sha256": "16b16ea4c6b65b5f01a5a2d5e24bf8ad83ebd5a289604fdbc4fb1dc2779dc51f",
+    "bytes": 6634
+  },
+  {
+    "file": "evidence/logs/raw_telemetry_mission_pad_flight_20261209_142820.csv",
+    "original_path": "raw_telemetry_mission_pad_flight_20261209_142820.csv",
+    "sha256": "99341f37969bb9feda61c7498027801cfe850607f6f439773ce2e0fb8ff87553",
+    "bytes": 7284
+  },
+  {
+    "file": "evidence/logs/raw_telemetry_mission_pad_flight_20261209_151748.csv",
+    "original_path": "raw_telemetry_mission_pad_flight_20261209_151748.csv",
+    "sha256": "1a95defc5f4ab443b41dc63359a53cc90ee093ed77aefb18f61c9c3f1ce8024b",
+    "bytes": 11121
+  },
+  {
+    "file": "evidence/logs/rc_events_mission_pad_flight_20261209_102443.csv",
+    "original_path": "rc_events_mission_pad_flight_20261209_102443.csv",
+    "sha256": "1467a805467f089d623fd101e9a6dcbffa20a0177f687610ec957ab8ce698728",
+    "bytes": 35
+  },
+  {
+    "file": "evidence/logs/rc_events_mission_pad_flight_20261209_103016.csv",
+    "original_path": "rc_events_mission_pad_flight_20261209_103016.csv",
+    "sha256": "1467a805467f089d623fd101e9a6dcbffa20a0177f687610ec957ab8ce698728",
+    "bytes": 35
+  },
+  {
+    "file": "evidence/logs/rc_events_mission_pad_flight_20261209_103810.csv",
+    "original_path": "rc_events_mission_pad_flight_20261209_103810.csv",
+    "sha256": "34d9755fc4f2c5872f18165765e9e30829e2e707bb96d61620fe55ebe917a0c9",
+    "bytes": 436
+  },
+  {
+    "file": "evidence/logs/rc_events_mission_pad_flight_20261209_105602.csv",
+    "original_path": "rc_events_mission_pad_flight_20261209_105602.csv",
+    "sha256": "beeeefdb91eb4ec68287c991cbf27a9f4a16a48346383e65c729a56ffde28af1",
+    "bytes": 279
+  },
+  {
+    "file": "evidence/logs/rc_events_mission_pad_flight_20261209_134607.csv",
+    "original_path": "rc_events_mission_pad_flight_20261209_134607.csv",
+    "sha256": "1467a805467f089d623fd101e9a6dcbffa20a0177f687610ec957ab8ce698728",
+    "bytes": 35
+  },
+  {
+    "file": "evidence/logs/rc_events_mission_pad_flight_20261209_134706.csv",
+    "original_path": "rc_events_mission_pad_flight_20261209_134706.csv",
+    "sha256": "1467a805467f089d623fd101e9a6dcbffa20a0177f687610ec957ab8ce698728",
+    "bytes": 35
+  },
+  {
+    "file": "evidence/logs/rc_events_mission_pad_flight_20261209_142702.csv",
+    "original_path": "rc_events_mission_pad_flight_20261209_142702.csv",
+    "sha256": "53204914c99feb73e25a0369a9f46005dabd8e1557dd9f20838f00e7ce5fe634",
+    "bytes": 287
+  },
+  {
+    "file": "evidence/logs/rc_events_mission_pad_flight_20261209_142738.csv",
+    "original_path": "rc_events_mission_pad_flight_20261209_142738.csv",
+    "sha256": "8773290f04bd676a6ba2eb6a1d7f879e2f258537d4cb5a9a40775188727eef91",
+    "bytes": 241
+  },
+  {
+    "file": "evidence/logs/rc_events_mission_pad_flight_20261209_142820.csv",
+    "original_path": "rc_events_mission_pad_flight_20261209_142820.csv",
+    "sha256": "aea3eedd73b3a040abb04cfb216e738c4aecd16a948cd6a7b9fa24b7b8d10e85",
+    "bytes": 807
+  },
+  {
+    "file": "evidence/logs/rc_events_mission_pad_flight_20261209_151748.csv",
+    "original_path": "rc_events_mission_pad_flight_20261209_151748.csv",
+    "sha256": "c295b1d88b67b4cb5bbce93d8b9767640bc8b7ec3f24f7448ab59a4eb1117318",
+    "bytes": 248
+  },
+  {
+    "file": "evidence/logs/visual_events_mission_pad_flight_20261209_102443.csv",
+    "original_path": "visual_events_mission_pad_flight_20261209_102443.csv",
+    "sha256": "a89f44c1e89a35e17b375ebcd94f02fafd9aeff60170e8f89a3b482c6b143ac0",
+    "bytes": 6715
+  },
+  {
+    "file": "evidence/logs/visual_events_mission_pad_flight_20261209_103016.csv",
+    "original_path": "visual_events_mission_pad_flight_20261209_103016.csv",
+    "sha256": "d40d973d88b96e46cefc50970b3b69d7c303382d86429f7620ca2dc18403b06d",
+    "bytes": 8187
+  },
+  {
+    "file": "evidence/logs/visual_events_mission_pad_flight_20261209_103810.csv",
+    "original_path": "visual_events_mission_pad_flight_20261209_103810.csv",
+    "sha256": "bf64d2dbbf3173fe7ab7584bc17d3df3256fe5bc8790da0e983be0781eabec5c",
+    "bytes": 674
+  },
+  {
+    "file": "evidence/logs/visual_events_mission_pad_flight_20261209_105602.csv",
+    "original_path": "visual_events_mission_pad_flight_20261209_105602.csv",
+    "sha256": "23e59171282fe353cd94dd6a268245b3dfd5826fc847fe10ecf314e22a1d792a",
+    "bytes": 3949
+  },
+  {
+    "file": "evidence/logs/visual_events_mission_pad_flight_20261209_134607.csv",
+    "original_path": "visual_events_mission_pad_flight_20261209_134607.csv",
+    "sha256": "e787f679ad0862083b4235157404252fe3ee089831d2ee7052b1581d431a3795",
+    "bytes": 57
+  },
+  {
+    "file": "evidence/logs/visual_events_mission_pad_flight_20261209_134706.csv",
+    "original_path": "visual_events_mission_pad_flight_20261209_134706.csv",
+    "sha256": "bc702beda3c9eb61def3f7f41f9ac611f7188450fcddca57ec061cece4e8cb66",
+    "bytes": 8188
+  },
+  {
+    "file": "evidence/logs/visual_events_mission_pad_flight_20261209_142702.csv",
+    "original_path": "visual_events_mission_pad_flight_20261209_142702.csv",
+    "sha256": "fc03b0a63a7943c7c547b3b2fa81c8baea98b5632c8f0d18eaa8bdfabf360d07",
+    "bytes": 2606
+  },
+  {
+    "file": "evidence/logs/visual_events_mission_pad_flight_20261209_142738.csv",
+    "original_path": "visual_events_mission_pad_flight_20261209_142738.csv",
+    "sha256": "456fd4ff0bd9d11280045d18bc9a60638f6625867b09b22ca2a372f83877eb1a",
+    "bytes": 1983
+  },
+  {
+    "file": "evidence/logs/visual_events_mission_pad_flight_20261209_142820.csv",
+    "original_path": "visual_events_mission_pad_flight_20261209_142820.csv",
+    "sha256": "af1b3f3f99992aea709cb016f705fab4a22656d03304e57baba70af306ff7a71",
+    "bytes": 2596
+  },
+  {
+    "file": "evidence/logs/visual_events_mission_pad_flight_20261209_151748.csv",
+    "original_path": "visual_events_mission_pad_flight_20261209_151748.csv",
+    "sha256": "ea3e84c4552792a03d186dc47a25e1f8f4c644401047552b450d286427f24271",
+    "bytes": 4280
+  },
+  {
+    "file": "evidence/reference/template_A_source.png",
+    "original_path": "captures/mission_pad_flight_20261202_164055/483105486531800_TAKEOFF_M25.png",
+    "sha256": "a3b2fe3c0036839f7006d1471d679f82c4b0a482917bbad761ec6017b2d93c40",
+    "bytes": 70653,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/reference/template_B_source.png",
+    "original_path": "captures/mission_pad_flight_20261204_153328/651902160191600_HOME_HOVER_MISS.png",
+    "sha256": "a9f48a3a6eb3848cb89d9342be2f3efb76f86dec17d618fc53fc8a84a4d76f73",
+    "bytes": 77959,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/frames/20261209_142820/1079969350332900_HOME_HOVER_M25.png",
+    "original_path": "captures/mission_pad_flight_20261209_142820/1079969350332900_HOME_HOVER_M25.png",
+    "sha256": "aed6ea87b0015468c35c8fcee7324b003e3391a1cd7b794fe2fbacd5fc87fdb0",
+    "bytes": 84962,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/frames/20261209_142820/1079969555808800_HOME_HOVER_M25.png",
+    "original_path": "captures/mission_pad_flight_20261209_142820/1079969555808800_HOME_HOVER_M25.png",
+    "sha256": "a495493eb37840d7bde165a6572667432c812f9d3663463351a9b7ddd237b6dc",
+    "bytes": 87875,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/frames/20261209_142820/1079969777825100_HOME_HOVER_M25.png",
+    "original_path": "captures/mission_pad_flight_20261209_142820/1079969777825100_HOME_HOVER_M25.png",
+    "sha256": "2313c42fba2e85e0f8182cd5ae4c17447f50784f2f86fb757693803115584cac",
+    "bytes": 86741,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/frames/20261209_142820/1079969983117200_HOME_HOVER_M25.png",
+    "original_path": "captures/mission_pad_flight_20261209_142820/1079969983117200_HOME_HOVER_M25.png",
+    "sha256": "fb7325db0a07a41f098dd8d8af723aac2757d481b84f5d5f207e37fab44c4147",
+    "bytes": 88456,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/frames/20261209_142820/1079970203348800_HOME_HOVER_M25.png",
+    "original_path": "captures/mission_pad_flight_20261209_142820/1079970203348800_HOME_HOVER_M25.png",
+    "sha256": "a9356dfe0c97330ec19be3374d248f719646d511ac5c86711dc66dc6abf7dd2e",
+    "bytes": 71670,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/frames/20261209_142820/1079970414825700_HOME_HOVER_M25.png",
+    "original_path": "captures/mission_pad_flight_20261209_142820/1079970414825700_HOME_HOVER_M25.png",
+    "sha256": "b7ad076fb2d719c9093c10f16f30627bba2fa36735b990bf58b39f7e9347049f",
+    "bytes": 85546,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/frames/20261209_142820/1079970626487100_HOME_HOVER_M25.png",
+    "original_path": "captures/mission_pad_flight_20261209_142820/1079970626487100_HOME_HOVER_M25.png",
+    "sha256": "980bdc83651f5d4afd1f595b6587a835b632cf36bcf136fca787ca948c038bf5",
+    "bytes": 86576,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/frames/20261209_142820/1079970829503700_HOME_HOVER_M25.png",
+    "original_path": "captures/mission_pad_flight_20261209_142820/1079970829503700_HOME_HOVER_M25.png",
+    "sha256": "94370f7049e36c6985c01d6bbce2a761d4dab8ee5476df0b926fabf495555222",
+    "bytes": 87871,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/frames/20261209_142820/1079971042900500_HOME_HOVER_M25.png",
+    "original_path": "captures/mission_pad_flight_20261209_142820/1079971042900500_HOME_HOVER_M25.png",
+    "sha256": "47de5436268c61f7cc87317f2f108768d6982a649850701651e1243ea4c2255a",
+    "bytes": 89571,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/frames/20261209_142820/1079971266874500_HOME_HOVER_MISS.png",
+    "original_path": "captures/mission_pad_flight_20261209_142820/1079971266874500_HOME_HOVER_MISS.png",
+    "sha256": "da02bc3fe3a375ae74bd6e6d3c0ad00f22c2fdea93a29ff3c0a35407aa5d946a",
+    "bytes": 74204,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/frames/20261209_142820/1079971508853200_HOME_HOVER_MISS.png",
+    "original_path": "captures/mission_pad_flight_20261209_142820/1079971508853200_HOME_HOVER_MISS.png",
+    "sha256": "12cceda9e3429f4333273f0cf9c6d016e8baf3ff27594bbddea1d0517e9c0792",
+    "bytes": 81753,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/frames/20261209_142820/1079971727431600_HOME_HOVER_MISS.png",
+    "original_path": "captures/mission_pad_flight_20261209_142820/1079971727431600_HOME_HOVER_MISS.png",
+    "sha256": "85d2573cd6a53d77566b7b58f4fd1ee26867ee8c9d1d84d22b41cdfef3ce7502",
+    "bytes": 86074,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/frames/20261209_151748/1082946782525500_HOME_HOVER_MISS.png",
+    "original_path": "captures/mission_pad_flight_20261209_151748/1082946782525500_HOME_HOVER_MISS.png",
+    "sha256": "9c5a7e37fef2e902fa64934f539fd746ba3180eecbae9f5e5b622e1a1cc1af35",
+    "bytes": 84603,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/frames/20261209_151748/1082946968770600_HOME_HOVER_MISS.png",
+    "original_path": "captures/mission_pad_flight_20261209_151748/1082946968770600_HOME_HOVER_MISS.png",
+    "sha256": "ed60a1aea452cc34176481867221aed9b909b7aacd72f0c75df173776a9fe7d7",
+    "bytes": 86291,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/frames/20261209_151748/1082947171315000_HOME_HOVER_MISS.png",
+    "original_path": "captures/mission_pad_flight_20261209_151748/1082947171315000_HOME_HOVER_MISS.png",
+    "sha256": "a6bce9e64f0a25f08cfb59d79f4218fd8c897de68897a9c869a27ddfbfda167f",
+    "bytes": 89359,
+    "width": 240,
+    "height": 320
+  },
+  {
+    "file": "evidence/path/A_path_01.jpg",
+    "original_path": "captures/final_dataset/A_path_01.jpg",
+    "sha256": "1aad50a3ee50ca7fc2ce10de700beba9964308259d5aaa0f82b5d0cdbb68f6f7",
+    "bytes": 14021,
+    "width": 320,
+    "height": 240
+  },
+  {
+    "file": "evidence/path/A_path_02.jpg",
+    "original_path": "captures/final_dataset/A_path_02.jpg",
+    "sha256": "323545c19f32ad6d5dba2c94a9e8e8195f6726e83c871190e676a5d39c3e2adf",
+    "bytes": 15135,
+    "width": 320,
+    "height": 240
+  },
+  {
+    "file": "evidence/path/A_path_03.jpg",
+    "original_path": "captures/final_dataset/A_path_03.jpg",
+    "sha256": "e9d377fd0b27057f26445123427f299ea45c9dc5ed05ad57117e584e233f9c9d",
+    "bytes": 13681,
+    "width": 320,
+    "height": 240
+  },
+  {
+    "file": "evidence/path/A_path_04.jpg",
+    "original_path": "captures/final_dataset/A_path_04.jpg",
+    "sha256": "4d7c9001b8dd3fd963b9dcf536f72be679aacc19278e1bcc53c85d5a1a9ff8af",
+    "bytes": 14821,
+    "width": 320,
+    "height": 240
+  },
+  {
+    "file": "evidence/path/A_path_05.jpg",
+    "original_path": "captures/final_dataset/A_path_05.jpg",
+    "sha256": "b2d8a93e1b1e5704cda97821370f0b316570650f3a7ef5b6237422cb26bf3732",
+    "bytes": 13938,
+    "width": 320,
+    "height": 240
+  },
+  {
+    "file": "evidence/path/A_path_06.jpg",
+    "original_path": "captures/final_dataset/A_path_06.jpg",
+    "sha256": "ecb2e1f668e3724da930aa4a16b108ab8b73b5fb0856539f868bec061e751954",
+    "bytes": 14398,
+    "width": 320,
+    "height": 240
+  },
+  {
+    "file": "evidence/path/A_path_07.jpg",
+    "original_path": "captures/final_dataset/A_path_07.jpg",
+    "sha256": "452e7c282207adcf92b6568a9f733e531d7d409a4804a7eaba534b12a2dd12a1",
+    "bytes": 14275,
+    "width": 320,
+    "height": 240
+  },
+  {
+    "file": "evidence/path/A_path_08.jpg",
+    "original_path": "captures/final_dataset/A_path_08.jpg",
+    "sha256": "fad209a1e41112660c4697173dfc88e836ea199b504a1652609c3d4afb51bbcb",
+    "bytes": 14345,
+    "width": 320,
+    "height": 240
+  },
+  {
+    "file": "evidence/path/A_path_09.jpg",
+    "original_path": "captures/final_dataset/A_path_09.jpg",
+    "sha256": "aa412525831fe67cea47b0f58afe6eb9d972d76db25fa766833d6fa786199568",
+    "bytes": 16135,
+    "width": 320,
+    "height": 240
+  },
+  {
+    "file": "evidence/path/A_path_10.jpg",
+    "original_path": "captures/final_dataset/A_path_10.jpg",
+    "sha256": "cde4f01629592be9d974028121dfaccdeeddd6f8f559c66c8dc9ab046cb6ffcb",
+    "bytes": 16278,
+    "width": 320,
+    "height": 240
+  }
+]
