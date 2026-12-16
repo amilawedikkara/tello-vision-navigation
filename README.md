@@ -80,7 +80,7 @@ Install OpenCV in the same isolated virtual environment and run:
 .\.venv\Scripts\python.exe -m tello_portfolio vision --output outputs/vision
 ~~~
 
-The image demo writes detection overlays for 15 hover frames, geometry overlays for 10 tape samples and corresponding CSV results. The two historical reference frames are used with the exact original template crops. **OpenCV execution is pending local validation**; it was unavailable in the packaging environment. The vision test cases are skipped when OpenCV is absent.
+The image demo writes detection overlays for 15 hover frames, geometry overlays for 10 tape samples and corresponding CSV results. The two historical reference frames are used with the exact original template crops. **Windows validation passed:** 27/27 tests, 15/15 selected pad matches and 10 path images processed. The vision test cases are skipped when OpenCV is absent.
 
 To regenerate the figure:
 
@@ -92,7 +92,7 @@ To regenerate the figure:
 ## Validation
 
 - Original supplied code: 24/24 source files passed Python compilation (static check, no imports or execution).
-- Packaged unit tests: 25 passed, 2 optional OpenCV tests skipped. See [test output](results/test_results.txt).
+- Packaged unit tests: 27 passed on Windows; the original packaging run passed 25 with 2 skipped. See [test output](results/test_results.txt).
 - 39 original CSVs, 27 selected original images, and their SHA-256 hashes are included. 1,261 raw telemetry rows, 513 visual-event rows and 51 RC-event rows were counted from these CSVs. These are row counts, not independent test counts.
 - A GitHub Actions workflow is supplied for offline tests and replay; its remote execution has not yet been verified.
 

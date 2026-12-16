@@ -25,4 +25,4 @@ There are 1,261 raw telemetry rows, 513 visual rows and 51 recorded RC-event row
 
 ## Verification scope
 
-Local checks are for controller arithmetic, velocity estimation, historical route decisions and evidence integrity. OpenCV image execution requires local verification. No live hardware, network, or motor command was used in portfolio validation.
+Local checks are for controller arithmetic, velocity estimation, historical route decisions and evidence integrity. OpenCV image execution passed Windows validation on 16 December 2026. No live hardware, network, or motor command was used in portfolio validation.
